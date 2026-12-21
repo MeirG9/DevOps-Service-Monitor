@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Virtualenv & secrets
+.env
+.env.*
+!.env.example
+venv/
+ENV/
+env/
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# Test & lint cache
+.cache/
+.pytest_cache/
+.ruff_cache/
+coverage/
+
+# Runtime data
+grafana/data/
+grafana/plugins/
+prometheus/data/

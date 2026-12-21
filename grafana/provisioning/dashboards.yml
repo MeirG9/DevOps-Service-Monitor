@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: 'Service Tracker Dashboards'
+    orgId: 1
+    folder: 'Service Tracker'
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards
