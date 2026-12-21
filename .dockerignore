@@ -1,0 +1,15 @@
+.git
+.github
+.gitignore
+.env
+.env.*
+tests
+docs
+grafana
+prometheus
+*.md
+__pycache__
+*.pyc
+.pytest_cache
+.venv
+venv
