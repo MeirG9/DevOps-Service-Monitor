@@ -4,7 +4,7 @@
 [![CD (GHCR)](https://github.com/MeirG9/DevOps-Service-Monitor/actions/workflows/cd.yml/badge.svg)](https://github.com/MeirG9/DevOps-Service-Monitor/actions/workflows/cd.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Containerized HTTP service availability monitor built with **Flask**, **Gunicorn**, **Prometheus**, **Grafana**, and automated **GitHub Actions CI/CD** (publishing signed-free, ephemeral-token container builds to **GHCR**).
+Containerized HTTP service availability monitor built with **Flask**, **Gunicorn**, **Prometheus**, **Grafana**, and automated **GitHub Actions CI/CD** (publishing container images to **GHCR** using GitHub's short-lived `GITHUB_TOKEN`).
 
 ---
 
